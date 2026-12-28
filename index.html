@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PSX Horror Starter</title>
+  <link rel="icon" href="./ui/key_e.png">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <canvas id="view" tabindex="0" aria-label="The game"></canvas>
+  <div id="hud" hidden>
+    <p id="hint"><img id="hint-key" alt=""><span id="hint-text"></span></p>
+    <p id="message" role="status"></p>
+    <i id="dot"></i>
+  </div>
+  <div id="fade"></div>
+  <main id="menu">
+    <h1 id="title">PSX HORROR STARTER</h1>
+    <p id="text">Find a way out of the ward.</p>
+    <button id="play" disabled>Loading</button>
+    <p id="controls">
+      <span>WASD walk</span> <span>Mouse look</span> <span>E use</span> <span>F torch</span> <span>Shift run</span> <span>Esc pause</span><br>
+      <span>Gamepad and touch work too</span>
+    </p>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
