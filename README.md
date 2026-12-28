@@ -100,8 +100,7 @@ after the end. MP3 files have a short gap otherwise.
 ## Put it online
 
 `npm run build` writes the game to `dist`. All links are relative, so the folder runs anywhere: zip its content for an
-itch.io HTML5 page, or let `.github/workflows/pages.yml` publish it to GitHub Pages (choose Settings > Pages > Source:
-GitHub Actions once).
+itch.io HTML5 page, or serve it from GitHub Pages or any static host.
 
 ## Tests
 
